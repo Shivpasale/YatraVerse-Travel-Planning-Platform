@@ -1,0 +1,65 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+
+  <div class="container-fluid">
+
+    <a class="navbar-brand fw-bold">
+      YatraVerse ✈
+    </a>
+
+    <div class="d-flex flex-wrap gap-2">
+
+      <a routerLink="/dashboard"
+         class="btn btn-outline-light">
+
+        Dashboard
+      </a>
+
+      <a routerLink="/trips"
+         class="btn btn-outline-light">
+
+        Trips
+      </a>
+
+      <a routerLink="/add-trip"
+         class="btn btn-outline-warning">
+
+        Add Trip
+      </a>
+
+      <a routerLink="/weather"
+         class="btn btn-outline-info">
+
+        Weather
+      </a>
+
+      <a routerLink="/maps"
+         class="btn btn-outline-success">
+
+        Maps
+      </a>
+
+      <a routerLink="/gallery"
+   class="btn btn-outline-primary">
+
+   Gallery
+</a>
+
+      <button
+        class="btn btn-outline-secondary"
+        (click)="toggleTheme()">
+
+        🌙 Theme
+      </button>
+
+      <button
+        class="btn btn-danger"
+        (click)="logout()">
+
+        Logout
+      </button>
+
+    </div>
+
+  </div>
+
+</nav>

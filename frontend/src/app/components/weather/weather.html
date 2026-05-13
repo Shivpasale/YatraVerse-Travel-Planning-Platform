@@ -1,0 +1,48 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="mb-4">
+            Weather Forecast 🌦
+        </h2>
+
+        <input type="text"
+               class="form-control mb-3"
+               [(ngModel)]="city"
+               placeholder="Enter City">
+
+        <button class="btn btn-primary"
+                (click)="searchWeather()">
+
+            Search Weather
+        </button>
+
+        <div *ngIf="weather"
+             class="mt-4">
+
+            <h3>
+                {{weather.name}}
+            </h3>
+
+            <h4>
+                🌡 Temperature:
+                {{weather.main.temp}} °C
+            </h4>
+
+            <h4>
+                💧 Humidity:
+                {{weather.main.humidity}} %
+            </h4>
+
+            <h4>
+                🌬 Wind:
+                {{weather.wind.speed}} km/h
+            </h4>
+
+        </div>
+
+    </div>
+
+</div>

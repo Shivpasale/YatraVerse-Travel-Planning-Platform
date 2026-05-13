@@ -1,0 +1,39 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="mb-4">
+            Explore Destinations 🗺
+        </h2>
+
+        <input type="text"
+               class="form-control mb-3"
+               [(ngModel)]="destination"
+               placeholder="Search Destination">
+
+        <button class="btn btn-success"
+                (click)="searchMap()">
+
+            Search
+        </button>
+
+        <div class="mt-4"
+             *ngIf="mapUrl">
+
+            <iframe
+              width="100%"
+              height="450"
+              [src]="mapUrl"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy">
+
+            </iframe>
+
+        </div>
+
+    </div>
+
+</div>

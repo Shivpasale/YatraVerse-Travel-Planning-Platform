@@ -1,0 +1,69 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="mb-4">
+            All Trips
+        </h2>
+
+        <table class="table table-bordered table-hover">
+
+            <thead class="table-dark">
+
+                <tr>
+
+                    <th>Title</th>
+
+                    <th>Destination</th>
+
+                    <th>Budget</th>
+
+                    <th>Description</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr *ngFor="let trip of trips">
+
+                    <td>{{trip.title}}</td>
+
+                    <td>{{trip.destination}}</td>
+
+                    <td>{{trip.budget}}</td>
+
+                    <td>{{trip.description}}</td>
+
+                    <td>
+
+                        <button
+                          class="btn btn-warning btn-sm me-2"
+                          (click)="editTrip(trip)">
+
+                            Update
+                        </button>
+
+                        <button
+                          class="btn btn-danger btn-sm"
+                          (click)="deleteTrip(trip.id)">
+
+                            Delete
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>

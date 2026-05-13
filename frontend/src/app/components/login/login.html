@@ -1,0 +1,31 @@
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="text-center mb-4">
+            YatraVerse Login
+        </h2>
+
+        <input type="email"
+               class="form-control mb-3"
+               [(ngModel)]="email"
+               placeholder="Enter Email">
+
+        <input type="password"
+               class="form-control mb-3"
+               [(ngModel)]="password"
+               placeholder="Enter Password">
+
+        <button class="btn btn-primary w-100"
+                (click)="login()">
+            Login
+        </button>
+
+        <a routerLink="/register"
+           class="mt-3 text-center">
+            Create Account
+        </a>
+
+    </div>
+
+</div>

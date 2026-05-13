@@ -1,0 +1,170 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-4 fade-in">
+
+    <!-- WELCOME SECTION -->
+
+    <div class="card shadow-lg border-0 p-5 mb-4 welcome-card">
+
+        <h1 class="fw-bold">
+
+            Welcome To YatraVerse ✈
+
+        </h1>
+
+        <p class="fs-5">
+
+            Hello,
+            <strong>
+                {{username}}
+            </strong>
+
+        </p>
+
+        <p>
+
+            Explore your journeys,
+            track your travel memories,
+            and manage trips smarter.
+
+        </p>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card dashboard-card text-center p-4 shadow border-0">
+
+                <h5>
+                    Total Trips
+                </h5>
+
+                <h1 class="text-primary">
+
+                    {{totalTrips}}
+
+                </h1>
+
+                <div class="progress mt-3">
+
+                    <div class="progress-bar bg-primary"
+                         style="width: 80%">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card dashboard-card text-center p-4 shadow border-0">
+
+                <h5>
+                    Total Budget
+                </h5>
+
+                <h1 class="text-success">
+
+                    ₹ {{totalBudget}}
+
+                </h1>
+
+                <div class="progress mt-3">
+
+                    <div class="progress-bar bg-success"
+                         style="width: 70%">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card dashboard-card text-center p-4 shadow border-0">
+
+                <h5>
+                    Destinations
+                </h5>
+
+                <h1 class="text-warning">
+
+                    {{totalDestinations}}
+
+                </h1>
+
+                <div class="progress mt-3">
+
+                    <div class="progress-bar bg-warning"
+                         style="width: 90%">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RECENT TRIPS -->
+
+    <div class="card shadow-lg border-0 mt-5 p-4">
+
+        <h3 class="mb-4">
+
+            Recent Trips 🌍
+
+        </h3>
+
+        <div class="row g-4">
+
+            <div class="col-md-4"
+                 *ngFor="let trip of recentTrips">
+
+                <div class="card recent-card shadow-sm border-0 p-3">
+
+                    <h4 class="text-primary">
+
+                        {{trip.title}}
+
+                    </h4>
+
+                    <p>
+
+                        📍 {{trip.destination}}
+
+                    </p>
+
+                    <p>
+
+                        💰 ₹ {{trip.budget}}
+
+                    </p>
+
+                    <p>
+
+                        📝 {{trip.description}}
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

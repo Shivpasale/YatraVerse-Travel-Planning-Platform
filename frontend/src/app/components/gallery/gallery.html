@@ -1,0 +1,53 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2>
+            Travel Gallery 📸
+        </h2>
+
+        <input type="text"
+               class="form-control mt-3"
+               placeholder="Image Title"
+               [(ngModel)]="title">
+
+        <input type="file"
+               class="form-control mt-3"
+               (change)="onFileChange($event)">
+
+        <button class="btn btn-primary mt-3"
+                (click)="uploadImage()">
+
+            Upload Image
+        </button>
+
+    </div>
+
+    <div class="row mt-5">
+
+        <div class="col-md-4 mb-4"
+             *ngFor="let image of images">
+
+            <div class="card shadow">
+
+                <img [src]="image.imageUrl"
+                     class="card-img-top"
+                     height="250">
+
+                <div class="card-body">
+
+                    <h5>
+                        {{image.title}}
+                    </h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

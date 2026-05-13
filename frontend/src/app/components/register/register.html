@@ -1,0 +1,31 @@
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="text-center mb-4">
+            Register
+        </h2>
+
+        <input type="text"
+               class="form-control mb-3"
+               [(ngModel)]="name"
+               placeholder="Enter Name">
+
+        <input type="email"
+               class="form-control mb-3"
+               [(ngModel)]="email"
+               placeholder="Enter Email">
+
+        <input type="password"
+               class="form-control mb-3"
+               [(ngModel)]="password"
+               placeholder="Enter Password">
+
+        <button class="btn btn-success w-100"
+                (click)="register()">
+            Register
+        </button>
+
+    </div>
+
+</div>
